@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+  <title>Создание веб сайта</title>
+  <link rel="stylesheet" href="css/main.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    crossorigin="anonymous" />
+</head>
+
+<body>
+  <header id="header">
+    <div class="input_find">
+      <input type="text" placeholder="Поиск" />
+    </div>
+    <p class="menu_bold">МЕНЮ</p>
+    <ul class="menu_box">
+      <li class="menu__item"><a href="#" class="menu__link"></a>ГЛАВНАЯ</li>
+      <li class="menu__item"><a href="#" class="menu__link"></a>ПРО НАС</li>
+      <li class="menu__item">
+        <a href="#" class="menu__link"></a>КОНТАКТЫ
+      </li>
+    </ul>
+    <p class="info_me">Информация про нас</p>
+    <div class="menu_news">
+      <div class="img_wrapper img_wrapper--menu">
+        <img src="img/3.1.jpg" />
+      </div>
+      <p class="p_info_news">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+      </p>
+    </div>
+    <div class="menu_news">
+      <div class="img_wrapper img_wrapper--menu">
+        <img src="img/3.2.jpg" />
+      </div>
+      <p class="p_info_news2">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+      </p>
+      <button class="btn">ДАЛЕЕ</button>
+    </div>
+    <p class="help_block">ПОМОЩЬ</p>
+    <p class="help_text">
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed eu leo
+      lacus. Nullam venenatis, dui nec luctus malesuada, mauris nibh finibus
+      neque, sed aliquam eros augue ac leo.
+    </p>
+    <div class="contacts_me">
+      <div class="email">
+        <i class="fa-solid fa-envelope fa-xl" style="color: #74c0fc"></i>
+        <p>test@itproger.com</p>
+      </div>
+      <div class="phone">
+        <i class="fa-solid fa-phone fa-xl" style="color: #74c0fc"></i>
+        <p>(000) 000 - 0000</p>
+      </div>
+      <div class="home">
+        <i class="fa-solid fa-house fa-xl" style="color: #74c0fc"></i>
+        <p>USA Washington Seattle Northway 13002</p>
+      </div>
+    </div>
+  </header>
+  <div id="wrapper">
+    <main id="main">
+      <i id="menu_icons" onclick="toggleNav()" class="fa-solid fa-bars fa-2xl" style="color: #74c0fc"></i>
+      <p class="h_portal">СМИ портал</p>
+      <div class="work_google">
+        <div class="work__google-textbox">
+          <h1>Работа мечты <br />компания Google</h1>
+          <p class="g_lorem">Что из себя представляет работа в Гугл?</p>
+          <p class="g_lorem2">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed eu
+            leo lacus. Nullam venenatis, dui nec luctus malesuada, mauris nibh
+            finibus neque, sed aliquam eros augue ac leo. Donec dictum
+            lobortis congue. Nullam vel interdum felis, vitae lobortis dolor.
+          </p>
+          <button>Читать далее</button>
+        </div>
+        <div class="img_wrapper img_wrapper--google">
+          <img class="img_google" src="img/work_google.jpg" />
+        </div>
+      </div>
+      <div class="last-news">
+        <h2>Последние опубликованные</h2>
+        <div class="news_items">
+          <div class="news_item">
+            <div class="img_wrapper">
+              <img class="img_news" src="img/news_1.jpg" />
+            </div>
+            <p class="p_news">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit?
+            </p>
+            <p class="news_text">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+              enim ad minim veniam, quis nostrud exercitation
+            </p>
+            <button>ДАЛЕЕ</button>
+          </div>
+          <div class="news_item">
+            <div class="img_wrapper">
+              <img class="img_news" src="img/news_2.jpg" />
+            </div>
+            <p class="p_news">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit?
+            </p>
+            <p class="news_text">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+              enim ad minim veniam, quis nostrud exercitation
+            </p>
+            <button>ДАЛЕЕ</button>
+          </div>
+          <div class="news_item">
+            <div class="img_wrapper">
+              <img class="img_news" src="img/news_3.jpg" />
+            </div>
+            <p class="p_news">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit?
+            </p>
+            <p class="news_text">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+              enim ad minim veniam, quis nostrud exercitation
+            </p>
+            <button>ДАЛЕЕ</button>
+          </div>
+          <div class="news_item">
+            <div class="img_wrapper">
+              <img class="img_news" src="img/news_4.jpg" />
+            </div>
+            <p class="p_news">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit?
+            </p>
+            <p class="news_text">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+              enim ad minim veniam, quis nostrud exercitation
+            </p>
+            <button>ДАЛЕЕ</button>
+          </div>
+          <div class="news_item">
+            <div class="img_wrapper">
+              <img class="img_news" src="img/news_5.jpg" />
+            </div>
+            <p class="p_news">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit?
+            </p>
+            <p class="news_text">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+              enim ad minim veniam, quis nostrud exercitation
+            </p>
+            <button>ДАЛЕЕ</button>
+          </div>
+          <div class="news_item">
+            <div class="img_wrapper">
+              <img class="img_news" src="img/news_6.jpg" />
+            </div>
+            <p class="p_news">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit?
+            </p>
+            <p class="news_text">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+              enim ad minim veniam, quis nostrud exercitation
+            </p>
+            <button>ДАЛЕЕ</button>
+          </div>
+        </div>
+      </div>
+      <div class="news_blocks">
+        <div class="news_block">
+          <div class="img_wrapper img_wrapper--news">
+            <img src="img/2.1.jpg" />
+          </div>
+          <p class="h_block">FRONT-END</p>
+          <p class="news_block_text">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+            eiusmod
+          </p>
+          <button>ДЕТАЛИ</button>
+        </div>
+        <div class="news_block">
+          <div class="img_wrapper img_wrapper--news">
+            <img src="img/2.2.jpg" />
+          </div>
+          <p class="h_block">SWIFT</p>
+          <p class="news_block_text">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+            eiusmod
+          </p>
+          <button>ДЕТАЛИ</button>
+        </div>
+        <div class="news_block">
+          <div class="img_wrapper img_wrapper--news">
+            <img src="img/2.3.jpg" />
+          </div>
+          <p class="h_block">PYTHON</p>
+          <p class="news_block_text">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+            eiusmod
+          </p>
+          <button>ДЕТАЛИ</button>
+        </div>
+        <div class="news_block">
+          <div class="img_wrapper img_wrapper--news">
+            <img src="img/2.4.jpg" />
+          </div>
+          <p class="h_block">ANGULAR</p>
+          <p class="news_block_text">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+            eiusmod
+          </p>
+          <button>ДЕТАЛИ</button>
+        </div>
+        <div class="news_block">
+          <div class="img_wrapper img_wrapper--news">
+            <img src="img/2.5.jpg" />
+          </div>
+          <p class="h_block">PHP & MySQL</p>
+          <p class="news_block_text">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+            eiusmod
+          </p>
+          <button>ДЕТАЛИ</button>
+        </div>
+      </div>
+    </main>
+    <footer class="footer">
+      <h2>Информация</h2>
+      <div class="footer_blocks">
+        <div class="footer_block">
+          <i class="fa-solid fa-users fa-2xl" style="color: #74c0fc"></i>
+          <div class="footer_texts">
+            <p class="p_news_item">Lorem ipsum dolor sit amet</p>
+            <p class="footer_text">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor incididunt ut
+            </p>
+          </div>
+        </div>
+        <div class="footer_block">
+          <i class="fa-brands fa-youtube fa-2xl" style="color: #74c0fc"></i>
+          <div class="footer_texts">
+            <p class="p_news_item">Lorem ipsum dolor sit amet</p>
+            <p class="footer_text">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor incididunt ut
+            </p>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+
+</html>
